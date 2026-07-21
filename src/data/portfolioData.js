@@ -50,15 +50,15 @@ const myPortfolioData = {
       authors: ["Lopez-Gonzalez, D.", "Gerald, J.", "Garcia-Martinez, A.",  "Chawla, N."
   
       ],
-      venue: "Abstract Submitted [International Congress on Obesity 2026]",
+      venue: "Abstract Accepted at International Congress on Obesity 2026",
     
       description:
         "",
       links: {
-        pdf: "#",
-        arxiv: "#",
-        code: "#",
-        website: "",
+        //pdf: "#",
+        //arxiv: "#",
+        //code: "#",
+        //website: "",
       },
       featured: true,
     },
@@ -67,16 +67,16 @@ const myPortfolioData = {
       id: "pub-2",
       title:
         "Embracing Missingness: Enhancing Similarity Measures via Probabilistic Embeddings",
-      year: "2025",
+      year: "2026",
       authors: [" J. Gerald", "Á. García-Martínez","Chawla, N. V.", " Feldman, K."],
-      venue: "[To Be submitted]",
+      venue: "Submitted to [ACM HEALTH]",
       description:
         "This paper introduces a probabilistic embedding framework to handle missing data when computing similarity measures. By modeling uncertainty explicitly, the approach enhances robustness and interpretability across heterogeneous datasets. Experiments demonstrate improvements in clustering and retrieval tasks compared to traditional imputation-based methods.",
       links: {
-        pdf: "#",
-        arxiv: "#",
-        code: "#",
-        website: "",
+        //pdf: "#",
+        //arxiv: "#",
+        //code: "#",
+        //website: "",
       },
       featured: true,
     },
@@ -85,7 +85,7 @@ const myPortfolioData = {
       id: "pub-3",
       title:
         "Multimorbidity as a Network of Chronic Disease in Colombia: Implications for Integrated Care",
-      year: "2025",
+      year: "2026",
       authors: [
         "J. Gerald",
         "G. Khvatskii",
@@ -95,13 +95,13 @@ const myPortfolioData = {
         "G. Buitrago Gutierrez",
         "N. V. Chawla",
       ],
-      venue: "[To be submitted - Lancet Regional Health]",
+      venue: "[Submitted to Lancet Regional Health]",
       description:
         "This study applies a fold-change analytical framework to examine health inequities within multimorbidity patterns. By quantifying disparities across population subgroups, the work provides actionable insights for designing targeted and equitable health policy interventions.",
       links: {
-        pdf: "#",
-        arxiv: "#",
-        code: "#",
+        //pdf: "#",
+        //arxiv: "#",
+        //code: "#",
         website: "",
       },
       featured: true,
@@ -167,6 +167,7 @@ const myPortfolioData = {
       term: "May 19 - Feb 2022",
     },
     {
+      id: "teach-4",
       role: "Machine learning Intern",
       course: " BUSoftTech, Chennai, India",
       term: "Jun 2021 - Aug 2021",
@@ -174,8 +175,16 @@ const myPortfolioData = {
   ],
 
   awards: [
+
     {
       id: "award-1",
+      title:"Lucy Graduate Scholar",
+      issuer: "Lucy Family Institute, University of Notre Dame",
+      date: "2025 - 2027",
+    },
+
+    {
+      id: "award-3",
       title: "Global Leaders Fellowship ($8000)",
       issuer: "The George Washington University",
       date: "2022 - 2023",
@@ -207,9 +216,9 @@ const myPortfolioData = {
     "about",
     "education",
     "publications",
-    "Experience",
     "awards",
     "talks",
+    "Experience",
   ],
 };
 
